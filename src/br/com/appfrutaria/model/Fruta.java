@@ -6,6 +6,7 @@ public class Fruta {
 	private double preco;
 	private int quantidade;
 	private String tipo;
+	static int totalItens;
 	
 	
 		public Fruta() {
@@ -13,6 +14,7 @@ public class Fruta {
 			this.preco = 0.0;
 			this.quantidade = 0;
 			this.tipo = " ";
+			totalItens++;
 		}
 	
 		public Fruta(String nome, double preco, int quantidade, String tipo) {
@@ -20,6 +22,7 @@ public class Fruta {
 			this.preco = preco;
 			this.quantidade = quantidade;
 			this.tipo = tipo;
+			Fruta.totalItens++;
 			
 		}
 
