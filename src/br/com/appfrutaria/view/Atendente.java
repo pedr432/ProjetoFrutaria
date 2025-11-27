@@ -12,68 +12,130 @@ public class Atendente {
 	}
 	
 	public int menuPrincipal() {
-		System.out.println("1 - Cadastrar uma fruta");
-		System.out.println("2 - Listar frutas");
-		System.out.println("3 - Remover fruta");
-		System.out.println("0 - Sair");
+		System.out.println("+====Frutaria======+");
+		System.out.println("| 1 - Cadastrar uma Fruta        | ");
+		System.out.println("| 2 - Cadastrar uma Verdura   |");		
+		System.out.println("|----------------------------------------|");		
+		System.out.println("| 3 - Listar Frutas                       |");
+		System.out.println("| 4 - Listar Verduras                  |");
+		System.out.println("|----------------------------------------|");		
+		System.out.println("| 5 - Remover Fruta                    |");
+		System.out.println("| 6 - Remover Verdura               |");
+		System.out.println("|----------------------------------------|");		
+		System.out.println("| 7 - Buscar Fruta                       |");
+		System.out.println("| 8 - Buscar Verdura                  |");
+		System.out.println("|----------------------------------------|");		
+		System.out.println("| 9 - Ver o total de Frutas          |");
+		System.out.println("| 10 - Ver o total de Verduras   |");
+		System.out.println("|----------------------------------------|");		
+		System.out.println("| 0 - Sair                                       |");
+		System.out.println("+==============+");
 		int opcao = los.nextInt();
 		los.nextLine();
 		return opcao;
 	}
 	
 	
-	public void cadastrarFruta() {
-		System.out.println("Digite o nome da fruta > ");
-		String nomeFruta = los.nextLine();
-		
-		System.out.println("Digite o preco da fruta > ");
-		double precoFruta = los.nextDouble();
-		
-		System.out.println("Digite a quantidade > ");
-		int quantidadeFruta = los.nextInt();
-	}
-	
 	
 	public String frutaNome() {
-		System.out.print("Digite o nome da fruta: ");
+		System.out.print("Digite o nome da Fruta >: ");
 		return los.nextLine();
 	}
 		
 	public double frutaPreco() {
-		System.out.print("Digite um preco para a fruta: ");
+		System.out.print("Digite um preco para a Fruta >: ");
 		return los.nextDouble();
 	}
 	
 	public int frutaQuantidade() {
-		System.out.print("Digite a quantidade: ");
+		System.out.print("Digite a quantidade >: ");
 		return los.nextInt();
 	}
 	
-	public String frutaTipo() {
+	public double frutaPeso() {
 		los.nextLine();
-		System.out.print("Digite o tipo da fruta: ");
+		System.out.print("Digite o tipo da Fruta >: ");
+		return los.nextDouble();
+	}
+	
+	
+	
+	
+	public String verduraNome() {
+		System.out.print("Digite o nome da Verdura >: ");
+		return los.nextLine();
+	}
+		
+	public double verduraPreco() {
+		System.out.print("Digite um preco para a Verdura >: ");
+		return los.nextDouble();
+	}
+	
+	public int verduraQuantidade() {
+		System.out.print("Digite a quantidade >: ");
+		return los.nextInt();
+	}
+	
+	public String verduraTipo() {
+		los.nextLine();
+		System.out.print("Digite o Tipo da Verdura >: ");
 		return los.nextLine();
 	}
 	
-	public void visualizar(Fruta fruta) {
+	public void visualizarFruta(Fruta fruta) {
 		System.out.println("---");
 		System.out.println("Nome: "+ fruta.getNome());
 		System.out.println("Preco: "+ fruta.getPreco());
 		System.out.println("Quantidade: "+ fruta.getQuantidade());
-		System.out.println("Tipo: "+ fruta.getTipo());
+		System.out.println("Peso: "+ fruta.getPeso());
+	}
+	
+	public void visualizarVerdura(Verdura verdura) {
+		System.out.println("---");
+		System.out.println("Nome >: "+ verdura.getNome());
+		System.out.println("Preco >: "+ verdura.getPreco());
+		System.out.println("Quantidade >: "+ verdura.getQuantidade());
+		System.out.println("Tipo >: "+ verdura.getTipo());
+	}
+	
+	public void visualizarSomaVerdura(int soma) {
+		System.out.println("Quantidade de Verduras >: "+ soma);
+	}
+	
+	public void visualizarSomaFruta(int soma) {
+		System.out.println("Quantidade de Frutas >: "+ soma);
 	}
 	
 	public String frutaRemover() {
-		System.out.print("Digite o nome da fruta que deseja remover: ");
+		System.out.print("Digite o nome da Fruta que deseja remover >: ");
+		return los.nextLine();
+	}
+	
+	public String verduraRemover() {
+		System.out.print("Digite o nome da Verdura que deseja remover >: ");
+		return los.nextLine();
+	}
+	
+	public String buscarFruta() {
+		System.out.println("Digite a Fruta que deseja buscar >:");
+		return los.nextLine();
+	}
+	
+	public String buscarVerdura() {
+		System.out.println("Digite a Verdura que deseja buscar >:");
 		return los.nextLine();
 	}
 	
 	public void visualizarFrutaRemovida(String nome) {
-		System.out.println("A fruta '"+ nome + "' foi removida.");
+		System.out.println("A Fruta '"+ nome + "' foi removida.");
+	}
+	
+	public void visualizarVerduraRemovida(String nome) {
+		System.out.println("A Verdura '"+ nome + "' foi removida.");
 	}
 	
 	public void menssagemNaoEncontrado(String nome) {
-		System.out.println("Fruta não encontrada!!!");
+		System.out.println("Não encontrado!!!");
 	}
 	
 	public void finalizarApp() {
